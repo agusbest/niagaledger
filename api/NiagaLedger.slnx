@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NiagaLedger.Api/NiagaLedger.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NiagaLedger.Tests/NiagaLedger.Tests.csproj" />
+  </Folder>
+</Solution>
